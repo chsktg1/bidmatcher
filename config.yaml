@@ -1,0 +1,10 @@
+company: Small US managed IT services and custom software development firm.
+capabilities:
+  - Cloud migrations and managed infrastructure
+  - Web applications and API integration
+  - Service desk and endpoint support
+naics: ["541511", "541512", "541519"]
+keywords: ["managed services", "software development", "IT support", "software"]
+lookback_days: 7
+cap: 15
+rush_ok: false

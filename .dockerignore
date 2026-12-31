@@ -1,0 +1,8 @@
+*
+!bidmatcher/
+!bidmatcher/*.py
+!pyproject.toml
+!uv.lock
+!.python-version
+!config.yaml
+**/__pycache__

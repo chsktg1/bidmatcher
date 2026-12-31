@@ -1,0 +1,20 @@
+[project]
+name = "bidmatcher"
+version = "0.1.0"
+description = "Evidence-checked, draft-only federal opportunity digests"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = ["httpx==0.28.1", "pydantic==2.12.5", "PyYAML==6.0.3"]
+
+[dependency-groups]
+dev = ["pytest==9.0.2", "ruff==0.14.10", "mypy==1.19.1", "types-PyYAML==6.0.12.20250915", "pytest-socket==0.7.0"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+addopts = "--disable-socket"
+pythonpath = ["."]
+
+[tool.ruff.lint]
+extend-select = ["I","UP","B"]

@@ -1,0 +1,11 @@
+{
+  "totalRecords": 1, "offset": 0, "limit": 1,
+  "opportunitiesData": [{
+    "noticeId": "5b345bbb7127b91a3ad577b203fc6f68",
+    "title": "Historic Office Renovation ",
+    "postedDate": "2018-05-04", "type": "Award Notice",
+    "typeOfSetAsideDescription": null, "responseDeadLine": null,
+    "naicsCode": "236220", "active": "Yes",
+    "uiLink": "https://beta.sam.gov/opp/5b345bbb7127b91a3ad577b203fc6f68/view"
+  }]
+}
